@@ -1,1 +1,4 @@
-Welcome to the Battleships-C wiki!
+Welcome to the Battleships Wiki
+###
+[[/images/Home_titlepic.png]]
+
